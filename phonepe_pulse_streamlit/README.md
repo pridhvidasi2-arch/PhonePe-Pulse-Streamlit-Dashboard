@@ -119,7 +119,7 @@ The dashboard will open in your default web browser.
 
 ## Author
 
-**Pridhvi Raju Dasi**
+**Dasi Pridhvi Raju**
 
 Aspiring Data Analyst
 
